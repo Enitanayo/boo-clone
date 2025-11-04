@@ -3,6 +3,7 @@
     "name": "mobileapp3",
     "slug": "mobileapp3",
     "version": "1.0.0",
+    "scheme": "mobileapp3",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -24,6 +25,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
